@@ -1,5 +1,7 @@
 # Heretaunga Plains Groundwater Model - Abstraction Sensitivity Analysis
 
+[![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 ## Overview
 
 MODFLOW-2005 model files for the Heretaunga Plains aquifer system with multiple abstraction sensitivity scenarios.
